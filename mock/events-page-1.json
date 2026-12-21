@@ -1,0 +1,24 @@
+{
+  "page": 1,
+  "total_pages": 2,
+  "events": [
+    {
+      "node": "Dual-GPU-Worker",
+      "level": "INFO",
+      "time": "14:58",
+      "message": "Batch queue drained cleanly; worker VRAM released back to idle baseline."
+    },
+    {
+      "node": "Win-Workstation",
+      "level": "WARN",
+      "time": "14:52",
+      "message": "Heartbeat lagged 38s during heavy build. Classified as DEGRADED instead of OFFLINE."
+    },
+    {
+      "node": "Control-Hub",
+      "level": "INFO",
+      "time": "14:40",
+      "message": "Snapshot written with generated_at timestamp; mobile clients verified FRESH."
+    }
+  ]
+}

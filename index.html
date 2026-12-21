@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0D1117" />
+  <title>Pocket Compute Radar</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div>
+        <div class="eyebrow">PRIVATE MESH · ZERO PUBLIC PORTS</div>
+        <h1>Pocket Compute Radar</h1>
+      </div>
+      <div id="freshness-badge" class="badge badge-stale" role="status" aria-live="polite">
+        CHECKING
+      </div>
+    </header>
+
+    <section class="summary-strip" aria-label="Snapshot summary">
+      <div class="summary-cell">
+        <span class="label">NODES</span>
+        <span id="summary-nodes" class="value">--</span>
+      </div>
+      <div class="summary-cell">
+        <span class="label">LAST SYNC</span>
+        <span id="summary-sync" class="value mono">--</span>
+      </div>
+      <div class="summary-cell">
+        <span class="label">STATE</span>
+        <span id="summary-state" class="value mono">--</span>
+      </div>
+    </section>
+
+    <section class="controls" aria-label="Demo controls">
+      <button id="btn-refresh" type="button" class="btn">Refresh Now</button>
+      <button id="btn-sim-stale" type="button" class="btn btn-secondary">Simulate Stale Cache</button>
+    </section>
+
+    <section id="stale-banner" class="banner hidden" role="alert">
+      Payload timestamp exceeded the 45s freshness window. Widgets are dimmed to prevent false-green status after mobile background resume.
+    </section>
+
+    <section aria-labelledby="nodes-heading">
+      <div class="section-head">
+        <h2 id="nodes-heading">Heterogeneous Nodes</h2>
+        <span class="hint mono">TTL: 25s warn · 90s offline</span>
+      </div>
+      <div id="node-list" class="node-list"></div>
+    </section>
+
+    <section aria-labelledby="events-heading">
+      <div class="section-head">
+        <h2 id="events-heading">Radar Event Timeline</h2>
+        <span id="page-indicator" class="hint mono">Page 1 / 2</span>
+      </div>
+      <ul id="event-list" class="event-list"></ul>
+      <nav class="pager" aria-label="Event pagination">
+        <button id="btn-prev" type="button" class="btn btn-secondary" disabled>Prev</button>
+        <button id="btn-next" type="button" class="btn btn-secondary">Next</button>
+      </nav>
+    </section>
+
+    <footer class="footer mono">
+      <span>MIT · Cleanroom Reference</span>
+      <span id="route-debug">base: ./</span>
+    </footer>
+  </main>
+
+  <script src="./radar.js"></script>
+</body>
+</html>

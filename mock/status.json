@@ -1,0 +1,46 @@
+{
+  "generated_at": "2026-12-21T07:10:00Z",
+  "demo_relative_clock": true,
+  "nodes": [
+    {
+      "name": "Dual-GPU-Worker",
+      "os": "Linux",
+      "role": "2×32GB = 64GB VRAM · ROCm Worker",
+      "heartbeat_age_sec": 6,
+      "metric_label": "VRAM",
+      "metric_used": 41.2,
+      "metric_total": 64.0,
+      "metric_unit": "GB"
+    },
+    {
+      "name": "Control-Hub",
+      "os": "Linux",
+      "role": "Task Scheduler & Aggregator",
+      "heartbeat_age_sec": 4,
+      "metric_label": "RAM",
+      "metric_used": 14.8,
+      "metric_total": 32.0,
+      "metric_unit": "GB"
+    },
+    {
+      "name": "Win-Workstation",
+      "os": "Windows",
+      "role": "Desktop Ops & Build",
+      "heartbeat_age_sec": 38,
+      "metric_label": "GPU",
+      "metric_used": 9.4,
+      "metric_total": 24.0,
+      "metric_unit": "GB"
+    },
+    {
+      "name": "Mac-Headless",
+      "os": "macOS",
+      "role": "24/7 Headless Runner",
+      "heartbeat_age_sec": 9,
+      "metric_label": "RAM",
+      "metric_used": 8.6,
+      "metric_total": 16.0,
+      "metric_unit": "GB"
+    }
+  ]
+}

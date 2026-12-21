@@ -1,0 +1,12 @@
+{
+  "name": "Pocket Compute Radar",
+  "short_name": "Radar",
+  "description": "Lightweight dark-mode PWA status radar for heterogeneous local compute setups with staleness guard, two-tier offline TTL, and sub-route safe pagination.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0D1117",
+  "theme_color": "#0D1117",
+  "icons": []
+}
