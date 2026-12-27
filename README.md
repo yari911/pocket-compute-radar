@@ -7,14 +7,9 @@
 
 ![Pocket Compute Radar Mobile Triptych Bento](assets/mobile-triptych-bento.png)
 
-<p align="center">
-  <picture>
-    <source type="image/webp" srcset="assets/radar-live-pulse.webp" />
-    <img src="assets/radar-live-pulse.gif" alt="Live state transition across FRESH, DEGRADED, 45s STALE guard, and sub-route safe page 2" width="760" />
-  </picture>
-</p>
+![Live state transition across FRESH, DEGRADED, 45s STALE guard, and sub-route safe page 2](assets/radar-live-pulse.gif)
 
-<sub>以上截图与动图均来自无头浏览器加载本仓合成演示数据（<code>./mock/*.json</code>）的真实渲染画面。</sub>
+<sub>以上截图与动图均来自无头浏览器加载本仓合成演示数据（<code>./mock/*.json</code>）的真实渲染画面（WebP 原件见 <a href="assets/radar-live-pulse.webp"><code>assets/radar-live-pulse.webp</code></a>）。</sub>
 
 ## 1080p 演示视频 · Walkthrough Video
 
@@ -31,13 +26,9 @@
 
 ## 零信任私网桥接架构 · Zero-Trust Bridge Architecture
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/zero-trust-bridge-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/zero-trust-bridge-light.svg" />
-    <img alt="Zero-trust private mesh bridge and staleness guard flow" src="assets/zero-trust-bridge-dark.svg" width="100%" />
-  </picture>
-</p>
+![Zero-trust private mesh bridge and staleness guard flow](assets/zero-trust-bridge-2x.png)
+
+<sub>无损矢量版（深/浅双主题）：[`assets/zero-trust-bridge-dark.svg`](assets/zero-trust-bridge-dark.svg) · [`assets/zero-trust-bridge-light.svg`](assets/zero-trust-bridge-light.svg)</sub>
 
 ## Quick Preview / 快速预览
 
