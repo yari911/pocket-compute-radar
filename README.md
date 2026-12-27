@@ -1,19 +1,19 @@
 # Pocket Compute Radar
 
-![Zero Build](https://img.shields.io/badge/Build-Zero%20Deps%20PWA-10B981) ![Version](https://img.shields.io/badge/Version-1.1.0-38BDF8) ![Network](https://img.shields.io/badge/Network-Private%20Mesh%20Only-1F2937) ![License](https://img.shields.io/badge/License-MIT-4B5563)
+![Zero Build](https://img.shields.io/badge/BUILD-ZERO_DEPS_PWA-111110?style=flat-square&labelColor=F4F1EA) ![Version](https://img.shields.io/badge/PLATE_II-v1.1.0-111110?style=flat-square&labelColor=F4F1EA) ![Network](https://img.shields.io/badge/NETWORK-PRIVATE_MESH_ONLY-111110?style=flat-square&labelColor=F4F1EA) ![License](https://img.shields.io/badge/LICENSE-MIT-111110?style=flat-square&labelColor=F4F1EA)
 
-**轻量、零构建依赖的暗色 PWA 状态雷达。** 专为多系统本地异构算力环境设计，经私网组网直连，不暴露任何公网端口。  
-**A minimal, zero-build, dark-mode PWA status radar** for heterogeneous local compute setups—designed to run behind a private mesh network with zero public ports exposed.
+**轻量、零构建依赖的状态雷达 PWA。** 专为多系统本地异构算力环境设计，经私网组网直连，不暴露任何公网端口（黑白木刻版画统编版）。  
+**A minimal, zero-build PWA status radar** for heterogeneous local compute setups—designed to run behind a private mesh network with zero public ports exposed.
 
-![Pocket Compute Radar Mobile Triptych Bento](assets/mobile-triptych-bento.png)
+![Pocket Compute Radar Woodcut Triptych Bento — PLATE II](assets/mobile-triptych-bento.png)
 
-![Live state transition across FRESH, DEGRADED, 45s STALE guard, and sub-route safe page 2](assets/radar-live-pulse.gif)
+![Woodcut oscilloscope state transitions across FRESH, DEGRADED, 45s STALE guard, and sub-route safe page 2](assets/radar-live-pulse.gif)
 
-<sub>以上截图与动图均来自无头浏览器加载本仓合成演示数据（<code>./mock/*.json</code>）的真实渲染画面（WebP 原件见 <a href="assets/radar-live-pulse.webp"><code>assets/radar-live-pulse.webp</code></a>）。</sub>
+<sub>以上截图与动图均来自无头浏览器以黑白木刻版画主题渲染本仓合成演示数据（<code>./mock/*.json</code>）的真实画面（WebP 原件见 [`assets/radar-live-pulse.webp`](assets/radar-live-pulse.webp)）。</sub>
 
 ## 1080p 演示视频 · Walkthrough Video
 
-[![Play Pocket Compute Radar v1.1.0 1080p Walkthrough MP4](assets/video-poster-1080p.png)](https://github.com/yari911/pocket-compute-radar/releases/download/v1.1.0/pocket-compute-radar-walkthrough.mp4)
+[![Play Pocket Compute Radar v1.1.0 1080p Woodcut Walkthrough MP4](assets/video-poster-1080p.png)](https://github.com/yari911/pocket-compute-radar/releases/download/v1.1.0/pocket-compute-radar-walkthrough.mp4)
 
 点击海报播放或下载：[`pocket-compute-radar-walkthrough.mp4` (`v1.1.0`, 1080p H.264, `faststart`)](https://github.com/yari911/pocket-compute-radar/releases/download/v1.1.0/pocket-compute-radar-walkthrough.mp4)。
 
@@ -26,9 +26,9 @@
 
 ## 零信任私网桥接架构 · Zero-Trust Bridge Architecture
 
-![Zero-trust private mesh bridge and staleness guard flow](assets/zero-trust-bridge-2x.png)
+![Zero-trust private mesh bridge and staleness guard woodcut diagram](assets/zero-trust-bridge-2x.png)
 
-<sub>无损矢量版（深/浅双主题）：[`assets/zero-trust-bridge-dark.svg`](assets/zero-trust-bridge-dark.svg) · [`assets/zero-trust-bridge-light.svg`](assets/zero-trust-bridge-light.svg)</sub>
+<sub>无损矢量木刻版（深/浅双主题）：[`assets/zero-trust-bridge-dark.svg`](assets/zero-trust-bridge-dark.svg) · [`assets/zero-trust-bridge-light.svg`](assets/zero-trust-bridge-light.svg)</sub>
 
 ## Quick Preview / 快速预览
 
@@ -51,7 +51,7 @@ No bundler, no Node runtime, no external CDN required.
 ## Three "False-Green" Postmortem Notes / 三个「假在线」踩坑复盘
 
 1. **Widget Staleness Guard（防缓存假活）**  
-   Mobile browsers often restore stale cached DOM/JSON when waking from background. `radar.js` strictly checks `Date.now() - Date.parse(payload.generated_at) > 45s` and downgrades cards to dimmed `STALE` gray state (`Last sync: Xs ago`) instead of showing a fake green badge.
+   Mobile browsers often restore stale cached DOM/JSON when waking from background. `radar.js` strictly checks `Date.now() - Date.parse(payload.generated_at) > 45s` and downgrades cards to dimmed `STALE` relief state (`Last sync: Xs ago`).
 
 2. **Two-Tier Offline Radar TTL（两档离线阈值）**  
    Heavy GPU inference and compilation spikes can momentarily delay heartbeats. Splitting `DEGRADED` (`>= 25s`) from `OFFLINE_TTL_EXPIRED` (`>= 90s`) eliminates noisy false-offline alerts while preserving real outage visibility.

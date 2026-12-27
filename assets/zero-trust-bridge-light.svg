@@ -1,64 +1,87 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Pocket Compute Radar Zero-Trust Read-Only Bridge">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Pocket Compute Radar woodcut bridge diagram">
   <defs>
-    <linearGradient id="pr-bg-light" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#F8F9FB"/>
-      <stop offset="100%" stop-color="#EDF1F6"/>
-    </linearGradient>
-    <marker id="pr-arr-light" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F766E"/>
-    </marker>
-    <style>
-      .f-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif; }
-      .f-mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
-      .flow { stroke-dasharray: 9 7; animation: prdash 2.2s linear infinite; }
-      .wave { stroke-dasharray: 320; animation: prwave 4s ease-in-out infinite; }
-      @keyframes prdash { from { stroke-dashoffset: 32; } to { stroke-dashoffset: 0; } }
-      @keyframes prwave { 0%,100% { opacity: 0.65; } 50% { opacity: 1; } }
-      @media (prefers-reduced-motion: reduce) { .flow, .wave { animation: none !important; } }
-    </style>
-  </defs>
-  <rect width="1200" height="420" rx="20" fill="url(#pr-bg-light)" stroke="#D1DAE6" stroke-width="1.5"/>
-  <text x="48" y="54" class="f-mono" font-size="13" letter-spacing="2.8" fill="#0F766E">ZERO-TRUST · READ-ONLY SNAPSHOT DIODE</text>
-  <text x="48" y="90" class="f-sans" font-size="28" font-weight="700" fill="#0F172A">Heterogeneous Compute → One-Way Bridge → Obsidian Glass PWA</text>
+    <pattern id="prl-hatch45" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(42)">
+      <rect width="8" height="8" fill="#F4F1EA"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#0E0E0D" stroke-width="1.35"/>
+    </pattern>
+    <pattern id="prl-hatch135" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-42)">
+      <rect width="7" height="7" fill="#F4F1EA"/>
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#0E0E0D" stroke-width="1.2"/>
+    </pattern>
+    <pattern id="prl-cross" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#F4F1EA"/>
+      <path d="M0 7 L7 0 M-1 1 L1 -1 M6 8 L8 6" stroke="#0E0E0D" stroke-width="0.95"/>
+      <path d="M0 0 L7 7 M6 -1 L8 1 M-1 6 L1 8" stroke="#0E0E0D" stroke-width="0.7"/>
+    </pattern>
+    <pattern id="prl-horiz" width="12" height="6" patternUnits="userSpaceOnUse">
+      <rect width="12" height="6" fill="#F4F1EA"/>
+      <line x1="0" y1="2" x2="12" y2="2" stroke="#0E0E0D" stroke-width="1.05"/>
+    </pattern>
+    <marker id="prl-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0E0E0D"/>
+    </marker></defs>
+  
+  <rect width="1200" height="420" fill="#F4F1EA"/>
+  <rect x="18" y="18" width="1164" height="384" fill="#F4F1EA" stroke="#0E0E0D" stroke-width="5"/>
+  <rect x="26" y="26" width="1148" height="368" fill="none" stroke="#0E0E0D" stroke-width="1.6"/>
+  <g stroke="#0E0E0D" stroke-width="1.2" fill="none">
+    <path d="M 10 22 V 10 H 22"/>
+    <path d="M 1190 22 V 10 H 1178"/>
+    <path d="M 10 398 V 410 H 22"/>
+    <path d="M 1190 398 V 410 H 1178"/>
+  </g>
+  <g transform="translate(1006, 38)">
+    <rect width="154" height="28" fill="#0E0E0D"/>
+    <rect x="2" y="2" width="150" height="24" fill="none" stroke="#F4F1EA" stroke-width="1"/>
+    <text x="77.0" y="18.5" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="1.6" fill="#F4F1EA">PLATE II · RADAR</text>
+  </g>
+  <text x="52" y="60" font-family="'Noto Sans Mono CJK SC', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="2.4" fill="#0E0E0D">ZERO-TRUST · READ-ONLY SNAPSHOT DIODE · SYNTHETIC MOCK</text>
+  <text x="52" y="100" font-family="'Noto Serif CJK SC', 'Noto Serif CJK TC', 'Noto Serif', Georgia, serif" font-size="31" font-weight="900" fill="#0E0E0D">Heterogeneous Compute → One-Way Bridge → Obsidian PWA</text>
+  <line x1="52" y1="114" x2="1148" y2="114" stroke="#0E0E0D" stroke-width="2"/>
 
-  <!-- Left: Compute Fleet -->
-  <g transform="translate(48, 132)">
-    <rect width="310" height="212" rx="16" fill="#FFFFFF" stroke="#D1DAE6"/>
-    <text x="20" y="32" class="f-mono" font-size="11" letter-spacing="1.4" fill="#2563EB">COMPUTE NODES (MOCK)</text>
-    <g class="f-mono" font-size="11.5">
-      <rect x="20" y="48" width="270" height="34" rx="8" fill="#F3F6FA" stroke="#D1DAE6"/>
-      <text x="34" y="69" fill="#0F172A">Dual-GPU-Worker · ROCm 64G</text>
-      <rect x="20" y="90" width="270" height="34" rx="8" fill="#F3F6FA" stroke="#D1DAE6"/>
-      <text x="34" y="111" fill="#0F172A">Control-Hub · Linux 32G</text>
-      <rect x="20" y="132" width="270" height="34" rx="8" fill="#F3F6FA" stroke="#D1DAE6"/>
-      <text x="34" y="153" fill="#0F172A">Win-Workstation · DEGRADED</text>
-      <rect x="20" y="174" width="270" height="28" rx="8" fill="#F3F6FA" stroke="#D1DAE6"/>
-      <text x="34" y="192" fill="#475569">Mac-Headless · 24/7 Edge</text>
+  <g transform="translate(52, 138)">
+    <rect width="320" height="206" fill="#F4F1EA" stroke="#0E0E0D" stroke-width="2.6"/>
+    <rect width="320" height="34" fill="#0E0E0D"/>
+    <text x="16" y="22" font-family="'Noto Sans Mono CJK SC', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#F4F1EA">COMPUTE NODES (MOCK)</text>
+    <g font-family="'Noto Sans Mono CJK SC', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="12.5" font-weight="700" fill="#0E0E0D">
+      <rect x="18" y="48" width="284" height="30" fill="#F4F1EA" stroke="#0E0E0D" stroke-width="1.3"/>
+      <text x="30" y="68">Dual-GPU-Worker · ROCm 64G</text>
+      <rect x="18" y="86" width="284" height="30" fill="#F4F1EA" stroke="#0E0E0D" stroke-width="1.3"/>
+      <text x="30" y="106">Control-Hub · Linux 32G</text>
+      <rect x="18" y="124" width="284" height="30" fill="url(#prl-hatch45)" stroke="#0E0E0D" stroke-width="1.3"/>
+      <rect x="26" y="128" width="268" height="22" fill="#F4F1EA"/>
+      <text x="30" y="144">Win-Workstation · DEGRADED</text>
+      <rect x="18" y="162" width="284" height="30" fill="#F4F1EA" stroke="#0E0E0D" stroke-width="1.3"/>
+      <text x="30" y="182">Mac-Headless · 24/7 Edge</text>
     </g>
   </g>
 
-  <line x1="362" y1="238" x2="438" y2="238" stroke="#0F766E" stroke-width="2.4" class="flow" marker-end="url(#pr-arr-light)"/>
+  <line x1="378" y1="241" x2="454" y2="241" stroke="#0E0E0D" stroke-width="2.6" stroke-dasharray="8 5" marker-end="url(#prl-arr)"/>
 
-  <!-- Center: One-Way Diode -->
-  <g transform="translate(444, 150)">
-    <rect width="262" height="176" rx="16" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.8"/>
-    <text x="131" y="34" text-anchor="middle" class="f-mono" font-size="11" letter-spacing="1.6" fill="#0F766E">ONE-WAY DIODE</text>
-    <text x="131" y="66" text-anchor="middle" class="f-sans" font-size="18" font-weight="600" fill="#0F172A">Read-Only Snapshot</text>
-    <text x="131" y="96" text-anchor="middle" class="f-mono" font-size="11.5" fill="#475569">generated_at + age_sec</text>
-    <text x="131" y="120" text-anchor="middle" class="f-mono" font-size="11.5" fill="#B45309">25s warn · 45s stale · 90s off</text>
-    <text x="131" y="148" text-anchor="middle" class="f-mono" font-size="10.5" fill="#64748B">NO WRITE API · NO PUBLIC PORT</text>
+  <g transform="translate(462, 138)">
+    <rect width="276" height="206" fill="#0E0E0D"/>
+    <rect x="8" y="8" width="260" height="190" fill="none" stroke="#F4F1EA" stroke-width="1.8"/>
+    <text x="138" y="48" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#F4F1EA">ONE-WAY DIODE</text>
+    <text x="138" y="86" text-anchor="middle" font-family="'Noto Serif CJK SC', 'Noto Serif CJK TC', 'Noto Serif', Georgia, serif" font-size="25" font-weight="900" fill="#F4F1EA">Read-Only Snapshot</text>
+    <line x1="36" y1="102" x2="240" y2="102" stroke="#F4F1EA" stroke-width="1.2"/>
+    <text x="138" y="128" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="12" fill="#F4F1EA">generated_at + age_sec</text>
+    <text x="138" y="156" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="12" font-weight="700" fill="#F4F1EA">25s warn · 45s stale · 90s off</text>
+    <text x="138" y="182" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="10.5" fill="#F4F1EA">NO WRITE API · NO PUBLIC PORT</text>
   </g>
 
-  <line x1="710" y1="238" x2="786" y2="238" stroke="#0F766E" stroke-width="2.4" class="flow" marker-end="url(#pr-arr-light)"/>
+  <line x1="744" y1="241" x2="820" y2="241" stroke="#0E0E0D" stroke-width="2.6" stroke-dasharray="8 5" marker-end="url(#prl-arr)"/>
 
-  <!-- Right: Obsidian PWA -->
-  <g transform="translate(792, 132)">
-    <rect width="360" height="212" rx="16" fill="#FFFFFF" stroke="#D1DAE6"/>
-    <text x="22" y="32" class="f-mono" font-size="11" letter-spacing="1.4" fill="#B45309">ZERO-BUILD MOBILE PWA</text>
-    <text x="22" y="62" class="f-sans" font-size="18" font-weight="600" fill="#0F172A">No False-Green Badges</text>
-    <path d="M 24 148 L 62 140 L 96 112 L 138 124 L 182 94 L 222 106 L 266 84 L 304 96 L 336 80" fill="none" stroke="#0F766E" stroke-width="2.5" class="wave"/>
-    <path d="M 24 166 L 78 162 L 128 148 L 188 152 L 246 138 L 302 142 L 336 130" fill="none" stroke="#2563EB" stroke-width="1.8" opacity="0.8"/>
-    <line x1="24" y1="176" x2="336" y2="176" stroke="#D1DAE6" stroke-width="1"/>
-    <text x="22" y="196" class="f-mono" font-size="10.5" fill="#475569">Relative ./mock/ routes · Sub-path safe (/m/)</text>
+  <g transform="translate(828, 138)">
+    <rect width="320" height="206" fill="#F4F1EA" stroke="#0E0E0D" stroke-width="2.6"/>
+    <rect width="320" height="34" fill="#0E0E0D"/>
+    <text x="16" y="22" font-family="'Noto Sans Mono CJK SC', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#F4F1EA">ZERO-BUILD MOBILE PWA</text>
+    <text x="18" y="64" font-family="'Noto Serif CJK SC', 'Noto Serif CJK TC', 'Noto Serif', Georgia, serif" font-size="20" font-weight="900" fill="#0E0E0D">No False-Green Badges</text>
+    <!-- Woodcut oscilloscope waveform -->
+    <rect x="18" y="78" width="284" height="90" fill="url(#prl-cross)" opacity="0.22" stroke="#0E0E0D" stroke-width="1.3"/>
+    <polyline points="22,148 56,132 84,138 118,104 150,122 184,96 218,116 254,88 296,108" fill="none" stroke="#0E0E0D" stroke-width="3"/>
+    <line x1="22" y1="126" x2="296" y2="126" stroke="#0E0E0D" stroke-width="1" stroke-dasharray="4 4"/>
+    <text x="18" y="188" font-family="'Noto Sans Mono CJK SC', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="11" fill="#0E0E0D">Relative ./mock/ routes · Sub-path (/m/)</text>
   </g>
+
+  <text x="52" y="376" font-family="'Noto Sans Mono CJK SC', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="11.5" fill="#0E0E0D">VANILLA JS  ·  ZERO BUNDLER  ·  STALE CACHE AUTOMATICALLY DIMMED TO HATCHED RELIEF</text>
 </svg>
